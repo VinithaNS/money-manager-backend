@@ -1,0 +1,26 @@
+{
+  "name": "money-manager-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Money Manager application",
+  "main": "server.js",
+  "scripts": {
+    "dev": "npx kill-port 3000 && nodemon server.js",
+    "start": "nodemon server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "money-manager",
+    "finance",
+    "expense-tracker",
+    "api"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^4.18.2",
+    "mongoose": "^7.6.0",
+    "nodemon": "^3.1.11"
+  }
+}
